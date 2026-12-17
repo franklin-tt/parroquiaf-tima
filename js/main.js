@@ -191,10 +191,11 @@ const modalData = {
   },
   historia: {
     title: 'Nuestra Señora del Rosario de Fátima',
-    waText: 'Hola, quisiera consultar información sobre las actividades o el rezo del día 13 en la parroquia.',
+    waText: 'Hola, quisiera consultar información sobre la Parroquia Ntra. Sra. del Rosario de Fátima en Sabanita.',
     html: `
-      <p>En 1917, en Cova da Iria, Fátima (Portugal), la Santísima Virgen se apareció a los pastorcitos Lucía, Francisco y Jacinta invitando a la oración diaria del Santo Rosario, la conversión y la paz en el mundo.</p>
-      <p>En Sabanita, Yaritagua, nuestra comunidad parroquial celebra su fiesta cada 13 de mayo y renueva su oración cada día 13.</p>
+      <p>En 1917, en Cova da Iria, Fátima (Portugal), la Santísima Virgen se apareció a los tres pastorcitos Lucía, Francisco y Jacinta con un llamado cercano y profundo a la oración diaria del Santo Rosario, la conversión del corazón y la paz entre los pueblos.</p>
+      <p>Su mensaje sigue siendo un refugio de esperanza para las familias que confían en su intercesión materna, recordándonos la importancia de la oración en el hogar, el perdón y la cercanía con Dios.</p>
+      <p>En Sabanita, Yaritagua, nuestra comunidad parroquial honra su patronazgo cada <strong>13 de mayo</strong>, pidiendo por cada familia, por los enfermos y por la paz de nuestra tierra.</p>
     `
   }
 };
