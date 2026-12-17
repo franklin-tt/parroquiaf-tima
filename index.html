@@ -115,27 +115,41 @@
         </div>
       </article>
 
-      <article class="card span-5 side-card motion-d" style="--side-delay: 90ms; display: flex; flex-direction: column; justify-content: space-between;">
-        <div>
+      <!-- Tarjeta rediseñada: Ubicación e identidad -->
+      <article class="card span-5 side-card motion-d identity-card-v2" style="--side-delay: 90ms;">
+        <div class="identity-v2-top">
           <span class="section-tag">Ubicación e identidad</span>
-          <h3>Sabanita · Yaritagua, Yaracuy</h3>
-          <p style="margin-top: 8px;">
-            Parroquia Nuestra Señora del Rosario de Fátima (Diócesis de San Felipe), sector Sabanita, Yaritagua.<br />
-            <strong>Párroco:</strong> Luis Sánchez.<br />
-            <strong>Despacho parroquial:</strong> Lunes a sábado, de 4:00 pm a 5:30 pm.
-          </p>
-          <div class="logo-showcase">
-            <div class="logo-circle">
-              <img class="parish-logo" src="logo-parroquia.jpg" alt="Logo oficial de la Parroquia Nuestra Señora del Rosario de Fátima" />
+          <div class="identity-v2-hero">
+            <div class="identity-v2-ring">
+              <div class="logo-circle identity-v2-logo">
+                <img class="parish-logo" src="logo-parroquia.jpg" alt="Logo oficial de la Parroquia Nuestra Señora del Rosario de Fátima" />
+              </div>
+            </div>
+            <div class="identity-v2-titles">
+              <h3>Sabanita · Yaritagua</h3>
+              <p>Diócesis de San Felipe · Yaracuy</p>
+              <span class="identity-v2-badge">Parroquia Ntra. Sra. del Rosario de Fátima</span>
+            </div>
+          </div>
+
+          <div class="identity-v2-meta">
+            <div class="identity-v2-item">
+              <span>Párroco</span>
+              <strong>Luis Sánchez</strong>
+            </div>
+            <div class="identity-v2-item">
+              <span>Despacho</span>
+              <strong>Lun a sáb · 4:00 – 5:30 pm</strong>
             </div>
           </div>
         </div>
-        <div style="margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: flex-start;">
-          <a href="https://maps.app.goo.gl/S4eB4yJf2hb7XJBY6?g_st=am" target="_blank" rel="noopener noreferrer" class="sacrament-btn" style="margin-top: 0;">
-            Ver en Google Maps →
+
+        <div class="identity-v2-actions">
+          <a href="https://maps.app.goo.gl/S4eB4yJf2hb7XJBY6?g_st=am" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            Abrir en Google Maps
           </a>
-          <button type="button" class="sacrament-btn" style="margin-top: 0;" data-modal="despacho">
-            Detalles de despacho y confesiones →
+          <button type="button" class="btn btn-ghost" data-modal="despacho">
+            Despacho y confesiones
           </button>
         </div>
       </article>
@@ -216,10 +230,7 @@
           <span class="patron-date">Fiesta Patronal · 13 de mayo</span>
           <h3>Patrona de la comunidad</h3>
           <p>
-            Celebramos cada <strong>13 de mayo</strong> la solemnidad de Nuestra Señora del Rosario de Fátima, pidiendo por las familias de Sabanita, Capilla San Isidro Labrador (El Salto) y Capilla San Antonio de Padua (La Piedra).
-          </p>
-          <p>
-            Cada <strong>día 13 del mes</strong> nos unimos en oración y en el rezo del Santo Rosario como signo de fe y esperanza.
+            Celebramos cada <strong>13 de mayo</strong> la solemnidad de Nuestra Señora del Rosario de Fátima, pidiendo por las familias de Sabanita. Virgen bendita, cuida nuestros hogares, danos paz y acompáñanos siempre en el camino de la fe.
           </p>
           <div>
             <button type="button" class="sacrament-btn" id="openHistoriaBtn">
@@ -230,7 +241,7 @@
       </article>
 
       <div class="patron-side">
-        <article class="card side-card motion-b" style="--side-delay: 90ms;">
+        <article class="card side-card motion-b" style="--side-delay: 90ms; height: 100%; display: flex; flex-direction: column; justify-content: center;">
           <h3>El Santo Rosario</h3>
           <p>Oración sencilla y cercana que acompaña la vida familiar y la fe de nuestra comunidad parroquial.</p>
           <div class="rosary-box">
@@ -251,10 +262,6 @@
             <div class="rosary-quote" id="rosaryQuote">“Virgen del Rosario de Fátima, ruega por nosotros y por la paz.”</div>
             <span class="rosary-hint">Toca el rosario para pasar la oración</span>
           </div>
-        </article>
-        <article class="card side-card motion-d" style="--side-delay: 160ms;">
-          <h3>Celebración en familia</h3>
-          <p>En las fiestas patronales y días especiales, las actividades y misas se anuncian en la parroquia o al 0414-5076339.</p>
         </article>
       </div>
     </div>
@@ -374,7 +381,7 @@
       </article>
     </div>
 
-    <div class="quick-tramites">
+    <div class="quick-tramites side-card motion-d" style="--side-delay: 90ms;">
       <div class="quick-tramites-copy">
         <h3>¿Necesitas iniciar un trámite o pedir una intención?</h3>
         <p>
@@ -382,14 +389,14 @@
         </p>
       </div>
       <div class="quick-chips">
-        <button type="button" class="chip" data-wa-tramite="Bautizo">Bautizo</button>
-        <button type="button" class="chip" data-wa-tramite="Intención de Misa">Intención de Misa</button>
-        <button type="button" class="chip" data-wa-tramite="Constancia o Partida">Constancia / Partida</button>
-        <button type="button" class="chip" data-wa-tramite="Matrimonio">Matrimonio</button>
+        <button type="button" class="chip side-card motion-a" style="--side-delay: 120ms;" data-wa-tramite="Bautizo">Bautizo</button>
+        <button type="button" class="chip side-card motion-b" style="--side-delay: 160ms;" data-wa-tramite="Intención de Misa">Intención de Misa</button>
+        <button type="button" class="chip side-card motion-c" style="--side-delay: 200ms;" data-wa-tramite="Constancia o Partida">Constancia / Partida</button>
+        <button type="button" class="chip side-card motion-d" style="--side-delay: 240ms;" data-wa-tramite="Matrimonio">Matrimonio</button>
       </div>
     </div>
 
-    <div class="notice-banner">
+    <div class="notice-banner side-card motion-c" style="--side-delay: 120ms;">
       <strong>Consultas y aranceles:</strong> Por política de atención directa, los montos, aranceles y datos de pago se consultan de manera privada en el despacho parroquial o a través de nuestro WhatsApp oficial.
     </div>
   </section>
@@ -421,7 +428,7 @@
       </article>
 
       <article class="card span-6 side-card motion-b" style="--side-delay: 90ms;">
-        <h3>Instagram Oficial</h3>
+        <h3>Redes Sociales</h3>
         <p>Síguenos para estar al tanto de avisos, actividades parroquiales y encuentros en comunidad.</p>
         <div class="social-circles">
           <a href="https://www.instagram.com/pfatimayaritagua13/" target="_blank" rel="noopener noreferrer" class="icon-circle" aria-label="Instagram oficial @pfatimayaritagua13">
@@ -429,6 +436,11 @@
               <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
               <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
               <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
+          </a>
+          <a href="https://www.tiktok.com/@pfatimayaritagua13?_r=1&_t=ZS-9CIF12wLluz" target="_blank" rel="noopener noreferrer" class="icon-circle" aria-label="TikTok oficial @pfatimayaritagua13">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
             </svg>
           </a>
           <a href="https://www.instagram.com/pfatimayaritagua13/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">@pfatimayaritagua13</a>
@@ -462,6 +474,11 @@
             <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
             <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
             <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+          </svg>
+        </a>
+        <a href="https://www.tiktok.com/@pfatimayaritagua13?_r=1&_t=ZS-9CIF12wLluz" target="_blank" rel="noopener noreferrer" class="icon-circle" aria-label="TikTok parroquial">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
           </svg>
         </a>
       </div>
